@@ -1,0 +1,1 @@
+![Prime Rib](http://bisoncouncil.com/static/assets/images/heroes-recipes/roasted-bison-prime-rib-with-chianti-sauce-cipollini-onions-and-cherry-tomatoes.png)
